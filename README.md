@@ -1,28 +1,62 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Evgeniy Hristoforu
-==========================================================================================================================================
-
-AI researcher / AI developer
-----------------------------
-
-I study AI of all types, study frameworks for working with it, study training different generative AI models.
-
-* 🖥️  See my portfolio at [🤗 HF.co](http://huggingface.co/ehristoforu)
-* ✉️  You can contact me at [evgeniyhristo@gmail.com](mailto:evgeniyhristo@gmail.com)
-* 🚀  I'm currently working on:
-    - [TensorLM-webui](https://github.com/ehristoforu/TensorLM-webui/tree/dev)
-    - [Stable DIffusion models: Fluently/Fluently XL](http://civitai.com/user/ehristoforu/models)
-* 🧠  I'm learning the Streamlit framework
-
-### Skills
-
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" /></a><a href="https://metamask.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" width="36" height="36" alt="MetaMask" /></a><a href="https://ethereum.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ethereum-colored.svg" width="36" height="36" alt="Ethereum" /></a><a href="https://polygon.technology/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/polygon-colored.svg" width="36" height="36" alt="Polygon" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a>
+<p align="center">
+  <picture>
+    <source
+      srcset="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=34&amp;duration=1&amp;pause=100000&amp;color=E6EDF3&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=700&amp;height=60&amp;lines=ehristoforu%2C+AI+Engineer+%26+Tech+Enthusiast"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=34&amp;duration=1&amp;pause=100000&amp;color=24292F&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=700&amp;height=60&amp;lines=ehristoforu%2C+AI+Engineer+%26+Tech+Enthusiast"
+      media="(prefers-color-scheme: light)"
+    />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=34&amp;duration=1&amp;pause=100000&amp;color=24292F&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=700&amp;height=60&amp;lines=ehristoforu%2C+AI+Engineer+%26+Tech+Enthusiast"
+      alt="ehristoforu, AI Engineer & Tech Enthusiast"
+    />
+  </picture>
 </p>
 
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img
+      src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,cpp,ts,js,react,nodejs,sqlite,cloudflare,nginx,vercel,netlify,docker,git,bash,linux,windows,vscode,visualstudio&amp;perline=10&amp;theme=dark"
+      height="120"
+      alt="skills"
+    />
+  </a>
+</p>
 
----
+<p align="center">
+  <picture>
+    <source
+      srcset="https://github-readme-stats-fast.vercel.app/api?username=ehristoforu&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru&amp;card_width=620&amp;bg_color=00000000&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;ring_color=58A6FF"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://github-readme-stats-fast.vercel.app/api?username=ehristoforu&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru&amp;card_width=620&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=24292F&amp;icon_color=0969DA&amp;ring_color=0969DA"
+      media="(prefers-color-scheme: light)"
+    />
+    <img
+      src="https://github-readme-stats-fast.vercel.app/api?username=ehristoforu&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru&amp;card_width=620&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=24292F&amp;icon_color=0969DA&amp;ring_color=0969DA"
+      width="620"
+      alt="GitHub stats"
+    />
+  </picture>
+</p>
 
-### Support Me
-
-<a href="https://www.donationalerts.com/r/ehristoforu"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a>
+<p align="center">
+  <picture>
+    <source
+      srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ehristoforu&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;card_width=620&amp;custom_title=Самые%20используемые%20языки&amp;bg_color=00000000&amp;title_color=58A6FF&amp;text_color=C9D1D9"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ehristoforu&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;card_width=620&amp;custom_title=Самые%20используемые%20языки&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=24292F"
+      media="(prefers-color-scheme: light)"
+    />
+    <img
+      src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ehristoforu&amp;layout=compact&amp;hide_border=true&amp;langs_count=8&amp;card_width=620&amp;custom_title=Самые%20используемые%20языки&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=24292F"
+      width="620"
+      alt="Самые используемые языки"
+    />
+  </picture>
+</p>
