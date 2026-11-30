@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "login": "ehristoforu",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "Al Engineer & Tech Enthusiast",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Russia"
+      },
+      {
+        "icon": "code",
+        "label": "ML · Agentic engineering"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Agentic engineer"
+      },
+      {
+        "icon": "code",
+        "label": "Python & Rust"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:cplusplusbuilder",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:huggingface",
+            "label": "HuggingFace"
+          },
+          {
+            "icon": "brand:googlecolab",
+            "label": "Google Colab"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercel"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "DeFooocus",
+      "FluentlyDiffusion",
+      "TensorLM-webui",
+      "polymerge",
+      "rev-llm",
+      "StableLive-sd-portable"
+    ],
+    "overrides": {
+      "DeFooocus": {
+        "shape": "cookie",
+        "icon": "format_paint"
+      },
+      "FluentlyDiffusion": {
+        "icon": "brush",
+        "shape": "cookie"
+      },
+      "TensorLM-webui": {
+        "icon": "edit_square",
+        "shape": "cookie"
+      },
+      "polymerge": {
+        "icon": "call_merge",
+        "shape": "cookie"
+      },
+      "rev-llm": {
+        "icon": "psychology",
+        "shape": "cookie"
+      },
+      "StableLive-sd-portable": {
+        "icon": "auto_towing",
+        "shape": "cookie"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Linktree",
+        "url": "https://linktr.ee/ehristoforu",
+        "style": "filled"
+      },
+      {
+        "icon": "brand:huggingface",
+        "label": "HuggingFace",
+        "url": "https://huggingface.co/ehristoforu",
+        "style": "tonal"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "CivitAI",
+        "url": "https://civitai.com/user/ehristoforu",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:telegram",
+        "label": "Telegram",
+        "url": "https://t.me/ehristoforu",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
