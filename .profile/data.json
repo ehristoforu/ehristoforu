@@ -1,0 +1,931 @@
+{
+ "key": "409bb3b",
+ "stars": 68,
+ "contributions": 993,
+ "repos": 67,
+ "followers": 83,
+ "languages": [
+  [
+   "HTML",
+   15449460
+  ],
+  [
+   "Vim Script",
+   12455863
+  ],
+  [
+   "Perl",
+   10299943
+  ],
+  [
+   "Python",
+   4224929
+  ],
+  [
+   "Raku",
+   3136532
+  ],
+  [
+   "TypeScript",
+   1606631
+  ],
+  [
+   "JavaScript",
+   850666
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 24,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 26,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 10,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 30,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 21
+ },
+ "pins": [
+  {
+   "name": "DeFooocus",
+   "url": "https://github.com/ehristoforu/DeFooocus",
+   "text": "Always focus on prompting and generating",
+   "fork": true,
+   "stars": 374,
+   "language": "Python",
+   "topics": [
+    "controlnet",
+    "deep-learning",
+    "focus",
+    "fooocus",
+    "gradio",
+    "photopea",
+    "rembg",
+    "stable-diffusion",
+    "ui",
+    "upscaling"
+   ]
+  },
+  {
+   "name": "polymerge",
+   "url": "https://github.com/ehristoforu/polymerge",
+   "text": "Merge anything. No model classes. No waiting for support.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "asr",
+    "automatic-speech-recognition",
+    "deep-learning",
+    "gguf",
+    "huggingface",
+    "llm",
+    "lora",
+    "mixture-of-experts",
+    "model-merging",
+    "model-pruning"
+   ]
+  },
+  {
+   "name": "FluentlyDiffusion",
+   "url": "https://github.com/ehristoforu/FluentlyDiffusion",
+   "text": "Modern Stable Diffusion models family - Fluently",
+   "fork": false,
+   "stars": 34,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "ckpt",
+    "deep-learning",
+    "diffusers",
+    "fine-tuning",
+    "fluently",
+    "img2img",
+    "ml",
+    "models",
+    "safetensors"
+   ]
+  },
+  {
+   "name": "rev-llm",
+   "url": "https://github.com/ehristoforu/rev-llm",
+   "text": "REV LLM is an independent project refining open-weight language and multimodal models through fine-tuning, LoRA, and model merging.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "docs",
+    "finetune-llm",
+    "gguf",
+    "llamacpp",
+    "llm",
+    "lm-evaluation-harness",
+    "merge",
+    "mergekit",
+    "open-weight",
+    "open-weight-models"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "DeFooocus",
+   "url": "https://github.com/ehristoforu/DeFooocus",
+   "text": "Always focus on prompting and generating",
+   "fork": true,
+   "stars": 374,
+   "language": "Python",
+   "topics": [
+    "controlnet",
+    "deep-learning",
+    "focus",
+    "fooocus",
+    "gradio",
+    "photopea",
+    "rembg",
+    "stable-diffusion",
+    "ui",
+    "upscaling"
+   ]
+  },
+  {
+   "name": "FluentlyDiffusion",
+   "url": "https://github.com/ehristoforu/FluentlyDiffusion",
+   "text": "Modern Stable Diffusion models family - Fluently",
+   "fork": false,
+   "stars": 34,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "ckpt",
+    "deep-learning",
+    "diffusers",
+    "fine-tuning",
+    "fluently",
+    "img2img",
+    "ml",
+    "models",
+    "safetensors"
+   ]
+  },
+  {
+   "name": "TensorLM-webui",
+   "url": "https://github.com/ehristoforu/TensorLM-webui",
+   "text": "Simple and modern webui for LLM models based LLaMA.",
+   "fork": false,
+   "stars": 10,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "gradio",
+    "gradio-python-llm",
+    "llamacpp",
+    "llm",
+    "llm-inference",
+    "lm",
+    "ml",
+    "portable",
+    "ui"
+   ]
+  },
+  {
+   "name": "StableLive-sd-portable",
+   "url": "https://github.com/ehristoforu/StableLive-sd-portable",
+   "text": "All popular SD-webuis in one repo (portable)",
+   "fork": false,
+   "stars": 8,
+   "language": "Batchfile",
+   "topics": [
+    "all-in-one",
+    "auto1111",
+    "comfyui",
+    "fooocus",
+    "for-windows",
+    "portable",
+    "sd-webui",
+    "stable-diffusion",
+    "defooocus",
+    "git-setup-in"
+   ]
+  },
+  {
+   "name": "stable-diffusion",
+   "url": "https://github.com/ehristoforu/stable-diffusion",
+   "text": "Try simple interface for Stable Diffusion with CUDA",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "free-warp-deploy",
+   "url": "https://github.com/ehristoforu/free-warp-deploy",
+   "text": "Бесплатный serverless-инструмент для генерации WARP-конфигураций WireGuard для защищённого подключения через Vercel и Netlify. Без VPS и базы данных.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "amnezia-wg",
+    "cloudflare-warp",
+    "deploy",
+    "netlify",
+    "netlify-deployment",
+    "netlify-functions",
+    "russian",
+    "typescript",
+    "vercel",
+    "vercel-deployment"
+   ]
+  },
+  {
+   "name": "bpla24",
+   "url": "https://github.com/ehristoforu/bpla24",
+   "text": "Бот для мониторинга БПЛА по регионам РФ. БПЛА24 — независимый некоммерческий сервис гражданского мониторинга и раннего оповещения об угрозах беспилотных летательных аппаратов (БПЛА), ракетной опасности, сигналах тревоги и отбоях опасности по территории Российской Федерации.",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "aiogram",
+    "bpla",
+    "docker",
+    "missiles",
+    "python",
+    "russian",
+    "sqlite",
+    "telegram",
+    "telegram-bot-2026",
+    "tgbot"
+   ]
+  },
+  {
+   "name": "profile-readme-generator",
+   "url": "https://github.com/ehristoforu/profile-readme-generator",
+   "text": "🎨 Enhance your GitHub profile with this amazing tool, which allows you to create a personalized README quickly and easily. This profile README generator is the best you'll find 🚀",
+   "fork": true,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Russian-Toolkit",
+   "url": "https://github.com/ehristoforu/Russian-Toolkit",
+   "text": "A collection of applications/services that every Russian needs.",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "MiniSearch",
+   "url": "https://github.com/ehristoforu/MiniSearch",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": [
+    "ai",
+    "ai-search",
+    "chatgpt",
+    "comfy",
+    "fast",
+    "image-creator",
+    "minisearch",
+    "opencopilot",
+    "search-engine",
+    "minisearch-delta"
+   ]
+  },
+  {
+   "name": "Rensor",
+   "url": "https://github.com/ehristoforu/Rensor",
+   "text": "Fast and Modern UI for creative AI",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "polymerge",
+   "url": "https://github.com/ehristoforu/polymerge",
+   "text": "Merge anything. No model classes. No waiting for support.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "asr",
+    "automatic-speech-recognition",
+    "deep-learning",
+    "gguf",
+    "huggingface",
+    "llm",
+    "lora",
+    "mixture-of-experts",
+    "model-merging",
+    "model-pruning"
+   ]
+  },
+  {
+   "name": "rev-llm",
+   "url": "https://github.com/ehristoforu/rev-llm",
+   "text": "REV LLM is an independent project refining open-weight language and multimodal models through fine-tuning, LoRA, and model merging.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "docs",
+    "finetune-llm",
+    "gguf",
+    "llamacpp",
+    "llm",
+    "lm-evaluation-harness",
+    "merge",
+    "mergekit",
+    "open-weight",
+    "open-weight-models"
+   ]
+  },
+  {
+   "name": "zmrobo-docs",
+   "url": "https://github.com/ehristoforu/zmrobo-docs",
+   "text": "ZMRobo Docs. Подробная открытая документация по программированию роботов ZMRobo на Python. Репозиторий рассчитан на начинающих и практическую работу с контроллерами RCU, моторами, датчиками, дисплеем, сервоприводами, AI-камерой и алгоритмами движения.",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "brick",
+    "docs",
+    "ev3",
+    "ev3dev",
+    "html",
+    "lego",
+    "markdown",
+    "pybricks",
+    "pybricksdev",
+    "python"
+   ]
+  },
+  {
+   "name": "segmoe-flux",
+   "url": "https://github.com/ehristoforu/segmoe-flux",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "snaplm-hub",
+   "url": "https://github.com/ehristoforu/snaplm-hub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "nezapret-configs",
+   "url": "https://github.com/ehristoforu/nezapret-configs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "wdtt-install",
+   "url": "https://github.com/ehristoforu/wdtt-install",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "wdtt",
+   "url": "https://github.com/ehristoforu/wdtt",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "gsmarena-dxomark-mobile-specs-api1",
+   "url": "https://github.com/ehristoforu/gsmarena-dxomark-mobile-specs-api1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "gsmarena-dxomark-mobile-specs-api-e2e31",
+   "url": "https://github.com/ehristoforu/gsmarena-dxomark-mobile-specs-api-e2e31",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "gsmarena-dxomark-mobile-specs-api",
+   "url": "https://github.com/ehristoforu/gsmarena-dxomark-mobile-specs-api",
+   "text": "The only open-source API combining GSMArena specs + DXOMark camera scores. Categorized samples (night, zoom, 200MP), smart search, Redis cache. Deploy in 2 min.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "FontaineRTC",
+   "url": "https://github.com/ehristoforu/FontaineRTC",
+   "text": "Единая панель управления OlcRTC и WDTT.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "tgbttstrstnnl123",
+   "url": "https://github.com/ehristoforu/tgbttstrstnnl123",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "xraycheck",
+   "url": "https://github.com/ehristoforu/xraycheck",
+   "text": "Скрипт для технического анализа конфигураций VLESS, VMess, Trojan, Shadowsocks, Hysteria, MTProto с возможностью эмуляции сетевых ограничений",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "snisite",
+   "url": "https://github.com/ehristoforu/snisite",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "testkey",
+   "url": "https://github.com/ehristoforu/testkey",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "testmap",
+   "url": "https://github.com/ehristoforu/testmap",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "cnN0bm5s",
+   "url": "https://github.com/ehristoforu/cnN0bm5s",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "v2jsoner",
+   "url": "https://github.com/ehristoforu/v2jsoner",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "v2rayjson",
+   "url": "https://github.com/ehristoforu/v2rayjson",
+   "text": "v2rayjson",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "anon",
+   "url": "https://github.com/ehristoforu/anon",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "testee",
+   "url": "https://github.com/ehristoforu/testee",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "dklsmcdkl",
+   "url": "https://github.com/ehristoforu/dklsmcdkl",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "epstein-archive-x",
+   "url": "https://github.com/ehristoforu/epstein-archive-x",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "vv",
+   "url": "https://github.com/ehristoforu/vv",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "subs",
+   "url": "https://github.com/ehristoforu/subs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "rmxtrans",
+   "url": "https://github.com/ehristoforu/rmxtrans",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "02031",
+   "url": "https://github.com/ehristoforu/02031",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "rurouter-hub",
+   "url": "https://github.com/ehristoforu/rurouter-hub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "openstress",
+   "url": "https://github.com/ehristoforu/openstress",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "aiserch",
+   "url": "https://github.com/ehristoforu/aiserch",
+   "text": "An AI-powered search engine with a generative UI",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ruserve",
+   "url": "https://github.com/ehristoforu/ruserve",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Metallic",
+   "url": "https://github.com/ehristoforu/Metallic",
+   "text": "A powerful web proxy built for speed and customization.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "UV-on-vercel",
+   "url": "https://github.com/ehristoforu/UV-on-vercel",
+   "text": "uv on one url, bare bones for testing",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Ultraviolet-for-vercel",
+   "url": "https://github.com/ehristoforu/Ultraviolet-for-vercel",
+   "text": "Modified version of Ultra-Violet for Vercel Deployments",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Hypertabs",
+   "url": "https://github.com/ehristoforu/Hypertabs",
+   "text": "A deployable version of Hypertabs.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Vanadium",
+   "url": "https://github.com/ehristoforu/Vanadium",
+   "text": "A simple, functionality-focused Ultraviolet front-end.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Ultraviolet-App",
+   "url": "https://github.com/ehristoforu/Ultraviolet-App",
+   "text": "Example application of Ultraviolet which can be deployed in production.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "nanoproxy",
+   "url": "https://github.com/ehristoforu/nanoproxy",
+   "text": "A minimalist web proxy built to be simple yet powerful.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "dogeub-v4",
+   "url": "https://github.com/ehristoforu/dogeub-v4",
+   "text": "An open-source web proxy frontend using TitaniumNetwork's Ultraviolet and Bare server API for routing TCP requests, ending internet censorship around the world.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "shadowsocks-over-websocket",
+   "url": "https://github.com/ehristoforu/shadowsocks-over-websocket",
+   "text": "免费使用 Heroku 部署 shadowsocks",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "sharoku",
+   "url": "https://github.com/ehristoforu/sharoku",
+   "text": "Personal vpn using v2ray and shadowsocks hosted on heroku",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Interstellar",
+   "url": "https://github.com/ehristoforu/Interstellar",
+   "text": "One of the most popular modern web proxies with blazing fast speeds and a variety of games.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "webproxy",
+   "url": "https://github.com/ehristoforu/webproxy",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "021309",
+   "url": "https://github.com/ehristoforu/021309",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mgfv3",
+   "url": "https://github.com/ehristoforu/mgfv3",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "testgorod",
+   "url": "https://github.com/ehristoforu/testgorod",
+   "text": "Created with StackBlitz ⚡️",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mergekit",
+   "url": "https://github.com/ehristoforu/mergekit",
+   "text": "Tools for merging pretrained large language models.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "transformers-llamafy",
+   "url": "https://github.com/ehristoforu/transformers-llamafy",
+   "text": "🤗 Transformers with Llamafy support",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "imgsys-public",
+   "url": "https://github.com/ehristoforu/imgsys-public",
+   "text": "imgsys backend",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Synergetic-Project",
+   "url": "https://github.com/ehristoforu/Synergetic-Project",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "test-s",
+   "url": "https://github.com/ehristoforu/test-s",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "sudo-hack",
+   "url": "https://github.com/ehristoforu/sudo-hack",
+   "text": "Fun python scripts for Beluga1 fans!",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "test-site",
+   "url": "https://github.com/ehristoforu/test-site",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "ehristoforu",
+   "url": "https://github.com/ehristoforu/ehristoforu",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "test",
+   "url": "https://github.com/ehristoforu/test",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
