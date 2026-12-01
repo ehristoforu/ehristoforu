@@ -1,37 +1,37 @@
 {
- "key": "409bb3b",
- "stars": 68,
- "contributions": 993,
- "repos": 67,
+ "key": "97b79b0e",
+ "stars": 64,
+ "contributions": 976,
+ "repos": 50,
  "followers": 83,
  "languages": [
   [
-   "HTML",
-   15449460
-  ],
-  [
-   "Vim Script",
-   12455863
-  ],
-  [
-   "Perl",
-   10299943
-  ],
-  [
    "Python",
-   4224929
-  ],
-  [
-   "Raku",
-   3136532
+   2125683
   ],
   [
    "TypeScript",
-   1606631
+   1350924
+  ],
+  [
+   "HTML",
+   252884
+  ],
+  [
+   "Less",
+   180415
   ],
   [
    "JavaScript",
-   850666
+   70755
+  ],
+  [
+   "CSS",
+   63820
+  ],
+  [
+   "Jupyter Notebook",
+   30526
   ]
  ],
  "days": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 3,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -353,35 +357,6 @@
    "topics": []
   },
   {
-   "name": "Russian-Toolkit",
-   "url": "https://github.com/ehristoforu/Russian-Toolkit",
-   "text": "A collection of applications/services that every Russian needs.",
-   "fork": false,
-   "stars": 2,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "MiniSearch",
-   "url": "https://github.com/ehristoforu/MiniSearch",
-   "text": "",
-   "fork": false,
-   "stars": 2,
-   "language": "HTML",
-   "topics": [
-    "ai",
-    "ai-search",
-    "chatgpt",
-    "comfy",
-    "fast",
-    "image-creator",
-    "minisearch",
-    "opencopilot",
-    "search-engine",
-    "minisearch-delta"
-   ]
-  },
-  {
    "name": "Rensor",
    "url": "https://github.com/ehristoforu/Rensor",
    "text": "Fast and Modern UI for creative AI",
@@ -478,60 +453,6 @@
    "topics": []
   },
   {
-   "name": "wdtt-install",
-   "url": "https://github.com/ehristoforu/wdtt-install",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "wdtt",
-   "url": "https://github.com/ehristoforu/wdtt",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "Go",
-   "topics": []
-  },
-  {
-   "name": "gsmarena-dxomark-mobile-specs-api1",
-   "url": "https://github.com/ehristoforu/gsmarena-dxomark-mobile-specs-api1",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "gsmarena-dxomark-mobile-specs-api-e2e31",
-   "url": "https://github.com/ehristoforu/gsmarena-dxomark-mobile-specs-api-e2e31",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "gsmarena-dxomark-mobile-specs-api",
-   "url": "https://github.com/ehristoforu/gsmarena-dxomark-mobile-specs-api",
-   "text": "The only open-source API combining GSMArena specs + DXOMark camera scores. Categorized samples (night, zoom, 200MP), smart search, Redis cache. Deploy in 2 min.",
-   "fork": true,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "FontaineRTC",
-   "url": "https://github.com/ehristoforu/FontaineRTC",
-   "text": "Единая панель управления OlcRTC и WDTT.",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "tgbttstrstnnl123",
    "url": "https://github.com/ehristoforu/tgbttstrstnnl123",
    "text": "",
@@ -550,48 +471,12 @@
    "topics": []
   },
   {
-   "name": "snisite",
-   "url": "https://github.com/ehristoforu/snisite",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "testkey",
-   "url": "https://github.com/ehristoforu/testkey",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "testmap",
-   "url": "https://github.com/ehristoforu/testmap",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
    "name": "cnN0bm5s",
    "url": "https://github.com/ehristoforu/cnN0bm5s",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "v2jsoner",
-   "url": "https://github.com/ehristoforu/v2jsoner",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
@@ -613,15 +498,6 @@
    "topics": []
   },
   {
-   "name": "testee",
-   "url": "https://github.com/ehristoforu/testee",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "dklsmcdkl",
    "url": "https://github.com/ehristoforu/dklsmcdkl",
    "text": "",
@@ -631,48 +507,12 @@
    "topics": []
   },
   {
-   "name": "epstein-archive-x",
-   "url": "https://github.com/ehristoforu/epstein-archive-x",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "vv",
-   "url": "https://github.com/ehristoforu/vv",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
    "name": "subs",
    "url": "https://github.com/ehristoforu/subs",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "rmxtrans",
-   "url": "https://github.com/ehristoforu/rmxtrans",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "02031",
-   "url": "https://github.com/ehristoforu/02031",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   },
   {
