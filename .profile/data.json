@@ -1,7 +1,7 @@
 {
- "key": "10500ada",
+ "key": "658f15a",
  "stars": 64,
- "contributions": 1274,
+ "contributions": 1264,
  "repos": 55,
  "followers": 84,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 4,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
