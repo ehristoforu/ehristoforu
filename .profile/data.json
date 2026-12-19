@@ -1,8 +1,8 @@
 {
- "key": "117ea464",
- "stars": 64,
- "contributions": 1309,
- "repos": 55,
+ "key": "1dc1f18d",
+ "stars": 59,
+ "contributions": 1312,
+ "repos": 22,
  "followers": 84,
  "languages": [
   [
@@ -10,28 +10,28 @@
    6308135
   ],
   [
-   "Python",
-   2277789
-  ],
-  [
-   "TypeScript",
-   1350924
-  ],
-  [
    "Kotlin",
-   1209479
+   1406315
+  ],
+  [
+   "Python",
+   646916
   ],
   [
    "Rust",
    512577
   ],
   [
-   "HTML",
-   307239
+   "C",
+   282924
   ],
   [
-   "C",
-   279359
+   "JavaScript",
+   203524
+  ],
+  [
+   "PHP",
+   160673
   ]
  ],
  "days": [
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 23,
     "day": 19,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 7,
+  "current": 8,
   "longest": 21
  },
  "pins": [
@@ -315,35 +315,6 @@
    ]
   },
   {
-   "name": "stable-diffusion",
-   "url": "https://github.com/ehristoforu/stable-diffusion",
-   "text": "Try simple interface for Stable Diffusion with CUDA",
-   "fork": false,
-   "stars": 3,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "free-warp-deploy",
-   "url": "https://github.com/ehristoforu/free-warp-deploy",
-   "text": "Бесплатный serverless-инструмент для генерации WARP-конфигураций WireGuard для защищённого подключения через Vercel и Netlify. Без VPS и базы данных.",
-   "fork": false,
-   "stars": 2,
-   "language": "TypeScript",
-   "topics": [
-    "amnezia-wg",
-    "cloudflare-warp",
-    "deploy",
-    "netlify",
-    "netlify-deployment",
-    "netlify-functions",
-    "russian",
-    "typescript",
-    "vercel",
-    "vercel-deployment"
-   ]
-  },
-  {
    "name": "bpla24",
    "url": "https://github.com/ehristoforu/bpla24",
    "text": "Бот для мониторинга БПЛА по регионам РФ. БПЛА24 — независимый некоммерческий сервис гражданского мониторинга и раннего оповещения об угрозах беспилотных летательных аппаратов (БПЛА), ракетной опасности, сигналах тревоги и отбоях опасности по территории Российской Федерации.",
@@ -362,15 +333,6 @@
     "telegram-bot-2026",
     "tgbot"
    ]
-  },
-  {
-   "name": "profile-readme-generator",
-   "url": "https://github.com/ehristoforu/profile-readme-generator",
-   "text": "🎨 Enhance your GitHub profile with this amazing tool, which allows you to create a personalized README quickly and easily. This profile README generator is the best you'll find 🚀",
-   "fork": true,
-   "stars": 2,
-   "language": "TypeScript",
-   "topics": []
   },
   {
    "name": "Rensor",
@@ -442,15 +404,6 @@
    ]
   },
   {
-   "name": "segmoe-flux",
-   "url": "https://github.com/ehristoforu/segmoe-flux",
-   "text": "",
-   "fork": true,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "23134421",
    "url": "https://github.com/ehristoforu/23134421",
    "text": "",
@@ -505,33 +458,6 @@
    "topics": []
   },
   {
-   "name": "nezapret-configs",
-   "url": "https://github.com/ehristoforu/nezapret-configs",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Batchfile",
-   "topics": []
-  },
-  {
-   "name": "tgbttstrstnnl123",
-   "url": "https://github.com/ehristoforu/tgbttstrstnnl123",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "xraycheck",
-   "url": "https://github.com/ehristoforu/xraycheck",
-   "text": "Скрипт для технического анализа конфигураций VLESS, VMess, Trojan, Shadowsocks, Hysteria, MTProto с возможностью эмуляции сетевых ограничений",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "cnN0bm5s",
    "url": "https://github.com/ehristoforu/cnN0bm5s",
    "text": "",
@@ -568,210 +494,12 @@
    "topics": []
   },
   {
-   "name": "subs",
-   "url": "https://github.com/ehristoforu/subs",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "rurouter-hub",
-   "url": "https://github.com/ehristoforu/rurouter-hub",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "openstress",
    "url": "https://github.com/ehristoforu/openstress",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "aiserch",
-   "url": "https://github.com/ehristoforu/aiserch",
-   "text": "An AI-powered search engine with a generative UI",
-   "fork": true,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "ruserve",
-   "url": "https://github.com/ehristoforu/ruserve",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Metallic",
-   "url": "https://github.com/ehristoforu/Metallic",
-   "text": "A powerful web proxy built for speed and customization.",
-   "fork": true,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "UV-on-vercel",
-   "url": "https://github.com/ehristoforu/UV-on-vercel",
-   "text": "uv on one url, bare bones for testing",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Ultraviolet-for-vercel",
-   "url": "https://github.com/ehristoforu/Ultraviolet-for-vercel",
-   "text": "Modified version of Ultra-Violet for Vercel Deployments",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Hypertabs",
-   "url": "https://github.com/ehristoforu/Hypertabs",
-   "text": "A deployable version of Hypertabs.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Vanadium",
-   "url": "https://github.com/ehristoforu/Vanadium",
-   "text": "A simple, functionality-focused Ultraviolet front-end.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Ultraviolet-App",
-   "url": "https://github.com/ehristoforu/Ultraviolet-App",
-   "text": "Example application of Ultraviolet which can be deployed in production.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "nanoproxy",
-   "url": "https://github.com/ehristoforu/nanoproxy",
-   "text": "A minimalist web proxy built to be simple yet powerful.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "dogeub-v4",
-   "url": "https://github.com/ehristoforu/dogeub-v4",
-   "text": "An open-source web proxy frontend using TitaniumNetwork's Ultraviolet and Bare server API for routing TCP requests, ending internet censorship around the world.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "shadowsocks-over-websocket",
-   "url": "https://github.com/ehristoforu/shadowsocks-over-websocket",
-   "text": "免费使用 Heroku 部署 shadowsocks",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "sharoku",
-   "url": "https://github.com/ehristoforu/sharoku",
-   "text": "Personal vpn using v2ray and shadowsocks hosted on heroku",
-   "fork": true,
-   "stars": 0,
-   "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "Interstellar",
-   "url": "https://github.com/ehristoforu/Interstellar",
-   "text": "One of the most popular modern web proxies with blazing fast speeds and a variety of games.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "webproxy",
-   "url": "https://github.com/ehristoforu/webproxy",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "021309",
-   "url": "https://github.com/ehristoforu/021309",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "mgfv3",
-   "url": "https://github.com/ehristoforu/mgfv3",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "testgorod",
-   "url": "https://github.com/ehristoforu/testgorod",
-   "text": "Created with StackBlitz ⚡️",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "mergekit",
-   "url": "https://github.com/ehristoforu/mergekit",
-   "text": "Tools for merging pretrained large language models.",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "transformers-llamafy",
-   "url": "https://github.com/ehristoforu/transformers-llamafy",
-   "text": "🤗 Transformers with Llamafy support",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "imgsys-public",
-   "url": "https://github.com/ehristoforu/imgsys-public",
-   "text": "imgsys backend",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   },
   {
@@ -784,44 +512,8 @@
    "topics": []
   },
   {
-   "name": "test-s",
-   "url": "https://github.com/ehristoforu/test-s",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "sudo-hack",
-   "url": "https://github.com/ehristoforu/sudo-hack",
-   "text": "Fun python scripts for Beluga1 fans!",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "test-site",
-   "url": "https://github.com/ehristoforu/test-site",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "CSS",
-   "topics": []
-  },
-  {
    "name": "ehristoforu",
    "url": "https://github.com/ehristoforu/ehristoforu",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "test",
-   "url": "https://github.com/ehristoforu/test",
    "text": "",
    "fork": false,
    "stars": 0,
