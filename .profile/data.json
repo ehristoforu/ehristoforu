@@ -1,17 +1,17 @@
 {
- "key": "32dfb6d9",
+ "key": "71aa62d3",
  "stars": 59,
- "contributions": 1368,
+ "contributions": 1390,
  "repos": 22,
  "followers": 84,
  "languages": [
   [
    "Go",
-   6332740
+   6506479
   ],
   [
    "Kotlin",
-   1826933
+   2161005
   ],
   [
    "Python",
@@ -22,16 +22,16 @@
    512577
   ],
   [
-   "C",
-   285439
-  ],
-  [
    "JavaScript",
    203524
   ],
   [
    "PHP",
    160673
+  ],
+  [
+   "TypeScript",
+   86858
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 31,
     "day": 21,
     "today": true
    },
