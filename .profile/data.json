@@ -1,17 +1,17 @@
 {
- "key": "a07a889b",
+ "key": "35c3fe96",
  "stars": 59,
- "contributions": 1478,
+ "contributions": 1490,
  "repos": 22,
  "followers": 84,
  "languages": [
   [
    "Go",
-   6733342
+   6733265
   ],
   [
    "Kotlin",
-   2289512
+   2326708
   ],
   [
    "Python",
@@ -133,14 +133,18 @@
    {
     "c": 55,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 12,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 13,
+  "current": 14,
   "longest": 21
  },
  "pins": [
