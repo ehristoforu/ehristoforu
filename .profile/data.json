@@ -1,8 +1,8 @@
 {
- "key": "6f4a2311",
+ "key": "724a803b",
  "stars": 59,
- "contributions": 1695,
- "repos": 23,
+ "contributions": 1738,
+ "repos": 24,
  "followers": 84,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Kotlin",
-   3755581
+   3755611
   ],
   [
    "Rust",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 47,
     "day": 1,
     "today": true
    },
@@ -398,6 +398,15 @@
     "pybricksdev",
     "python"
    ]
+  },
+  {
+   "name": "RawlineMobile",
+   "url": "https://github.com/ehristoforu/RawlineMobile",
+   "text": "RawlineMobile: клиент sing-box/Xray для Android с поддержкой MRTT, qWDTT, WDTT Plus, CSQTT, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "1357900",
